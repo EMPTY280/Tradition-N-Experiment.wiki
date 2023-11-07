@@ -16,6 +16,9 @@ Price 70 / Rarity 3
 |----|
 |3|
 
+|ID|TNE_TWINDRONE|
+|-|-|
+
 <br>
 
 ## Swarm Drone Pod
@@ -33,6 +36,9 @@ Price 85 / Rarity 4
 |----|
 |3|
 
+|ID|TNE_DRONEPOD|
+|-|-|
+
 <br>
 
 ## Peace Drone [Anti-Pers / Boarding]
@@ -49,6 +55,9 @@ Price 40 / Rarity 4
 |Power|
 |----|
 |1|
+
+|ID|TNE_PEACEDRONE_DEFEND|TNE_PEACEDRONE_BOARDER|
+|-|-|-|
 
 <br>
 
@@ -68,6 +77,9 @@ Price 70 / Rarity 4
 |----|
 |3|
 
+|ID|TNE_EXOBREACHER|
+|-|-|
+
 <br>
 
 - Exothermic Breacher†  
@@ -86,6 +98,9 @@ Price 70 / Rarity 0
 |----|
 |2|
 
+|ID|TNE_EXOBREACHER_LOWPOWER|
+|-|-|
+
 <br>
 
 ## Vent Drone [Anti-Pers / Boarding]  
@@ -103,6 +118,9 @@ Price 65 / Rarity 3
 |Power|
 |----|
 |2|
+
+|ID|TNE_VENTDRONE_DEFEND|TNE_VENTDRONE_BOARDER|
+|-|-|-|
 
 <br>
 
@@ -123,6 +141,9 @@ Price 75 / Rarity 4
 |----|
 |3|
 
+|ID|TNE_DISCHARGEDRONE|
+|-|-|
+
 <br>
 
 ## The Shipwrecker  
@@ -139,5 +160,8 @@ Price 130 / Rarity 5
 |Power|
 |----|
 |4|
+
+|ID|TNE_SHIPWRECKER|
+|-|-|
 
 <br>

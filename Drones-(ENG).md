@@ -1,5 +1,5 @@
 # Crew Drones
-- Twin Battle Drone
+## Twin Battle Drone
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/6b9627db-97c0-46d1-b8d0-4bdd29bd6a63)
 
@@ -18,7 +18,7 @@ Price 70 / Rarity 3
 
 <br>
 
-- Swarm Drone Pod
+## Swarm Drone Pod
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/e1294473-aeac-46ac-89e0-021d79ddb6cd)
 
@@ -35,7 +35,7 @@ Price 85 / Rarity 4
 
 <br>
 
-- Peace Drone [Anti-Pers / Boarding]
+## Peace Drone [Anti-Pers / Boarding]
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/abbb6cc6-7309-44b0-bda4-e9c85816cbc9)
 
@@ -52,7 +52,7 @@ Price 40 / Rarity 4
 
 <br>
 
-- Exothermic Breacher  
+## Exothermic Breacher  
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/13cd0f2c-fbd3-4be0-8d86-1ad635c21527)
 
@@ -88,7 +88,7 @@ Price 70 / Rarity 0
 
 <br>
 
-- Vent Drone [Anti-Pers / Boarding]  
+## Vent Drone [Anti-Pers / Boarding]  
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/74d72c73-7b72-480f-b610-657bcdc11ff8)
 
@@ -106,7 +106,7 @@ Price 65 / Rarity 3
 
 <br>
 
-- Discharge Drone  
+## Discharge Drone  
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/9715f26f-78d0-496d-bf0d-ba35930d74d5)
 
@@ -125,7 +125,7 @@ Price 75 / Rarity 4
 
 <br>
 
-- The Shipwrecker  
+## The Shipwrecker  
 
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/c350dd87-b261-43a2-85f1-935df9fa7985)
 

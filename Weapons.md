@@ -64,7 +64,7 @@ Price 100 / Rarity 4
 
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
-Price 50 / Rarity 1   
+Price 50 / Rarity 2   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|
 |----|-|-|-|-|
 |2|14|1|2|10|
@@ -72,6 +72,30 @@ Price 50 / Rarity 1
 |ID|TNE_RAILGUN_1|
 |-|-|
 <br>
+
+## 'Daedalus' Railgun
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fd6d9c46-9782-4617-b178-28edfc98e1d9)
+
+> "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
+
+Price 65 / Rarity 3   
+|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|
+|----|-|-|-|-|
+|3|17|1|3|10|
+
+|ID|TNE_RAILGUN_2|
+|-|-|
+<br>
+
+# Beam Weapons
+
+# Focus Weapons
+
+# Bomb Weapons
+
+# Particle Weapons
+
+# External Systems
 
 
 ## "NAME"
@@ -83,7 +107,11 @@ Price 0 / Rarity 0
 |----|-|-|-|-|-|-|
 |0|0|0|0|0|0|0|
 
+|ID|---|
+|-|-|
+
 <br>
+
 
 
 (WIP)

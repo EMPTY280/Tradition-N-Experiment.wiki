@@ -65,9 +65,9 @@ Price 100 / Rarity 4
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
 Price 50 / Rarity 2   
-|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|
-|----|-|-|-|-|
-|2|14|1|2|10|
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Pierce|
+|----|-|-|-|-|-|
+|2|14|1|1|2|10|
 
 |ID|TNE_RAILGUN_1|
 |-|-|
@@ -79,9 +79,9 @@ Price 50 / Rarity 2
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
 Price 65 / Rarity 3   
-|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|
-|----|-|-|-|-|
-|3|17|1|3|10|
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Pierce|
+|----|-|-|-|-|-|
+|3|17|1|1|3|10|
 
 |ID|TNE_RAILGUN_2|
 |-|-|

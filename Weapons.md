@@ -98,7 +98,7 @@ Price 65 / Rarity 3
 Price 45 / Rarity 1  
 |Power|Charge Time|Base Hull Damage|Total Crew Damage|Shield Pierce|Breach Chance|Stun Chance|
 |----|-|-|-|-|-|-|
-|1|12|1|30|4|1|100% (5 Seconds)|
+|1|12|1|30|1|4|100% (5 Seconds)|
 
 |Locks down room upon impact|
 |-|

@@ -1,11 +1,15 @@
 # Crew Drones
-- <img src="---"> Twin Battle Drone
+- Twin Battle Drone
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/6b9627db-97c0-46d1-b8d0-4bdd29bd6a63)
+
 
 > "A special battle drone that additionally deploys temporary drone on board. temp drone does not require power, but cannot have benefits of drone upgrades."  <br><br>
 -135 HP, 1.1x combat damage  
 -0.7x movement speed  
 -Cannot heal  
 -Temp drone lifetime: 30 seconds
+
 
 Price 70 / Rarity 3  
 |Power|
@@ -14,7 +18,9 @@ Price 70 / Rarity 3
 
 <br>
 
-- <img src="---"> Swarm Drone Pod
+- Swarm Drone Pod
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/e1294473-aeac-46ac-89e0-021d79ddb6cd)
 
 > "A boarding-pod modified for drones. breaches into the enemy ship and releases 3 small combat drones. Drone Pod only requires power until they hit the enemy ship."  <br><br>
 -Very slow flight speed  
@@ -29,7 +35,9 @@ Price 85 / Rarity 4
 
 <br>
 
-- <img src="---"> Peace Drone [Anti-Pers / Boarding]
+- Peace Drone [Anti-Pers / Boarding]
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/abbb6cc6-7309-44b0-bda4-e9c85816cbc9)
 
 > "A Drone created by Zoltan Pacifists. It emits particular electromagnetic waves that make every crew in room unable to fight, sabotage, and use abilities. Drones are immune to this effect."  <br><br>
 -125 HP, 0.4x movement speed  
@@ -44,7 +52,9 @@ Price 40 / Rarity 4
 
 <br>
 
-- <img src="---"> Exothermic Breacher  
+- Exothermic Breacher  
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/13cd0f2c-fbd3-4be0-8d86-1ad635c21527)
 
 > "A Drone loaded with thermite explosives. it periodically combusts itself, making mayhem on enemy ship."  <br><br>
 -200 HP, Immune to fire damage  
@@ -60,7 +70,9 @@ Price 70 / Rarity 4
 
 <br>
 
-- <img src="---"> Exothermic Breacher†  
+- Exothermic Breacher†  
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/13cd0f2c-fbd3-4be0-8d86-1ad635c21527)
 
 > "A Drone loaded with thermite explosives. it periodically combusts itself, making mayhem on enemy ship."  <br><br>
 -200 HP, Immune to fire damage  
@@ -76,7 +88,9 @@ Price 70 / Rarity 0
 
 <br>
 
-- <img src="---"> Vent Drone [Anti-Pers / Boarding]  
+- Vent Drone [Anti-Pers / Boarding]  
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/74d72c73-7b72-480f-b610-657bcdc11ff8)
 
 > "This drone is equipped with Shell's gas tech. It absorbs oxygen in located room and then releases toxic gas."  <br><br>
 -160 HP, 0.6x movement speed  
@@ -92,7 +106,9 @@ Price 65 / Rarity 3
 
 <br>
 
-- <img src="---"> Discharge Drone  
+- Discharge Drone  
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/9715f26f-78d0-496d-bf0d-ba35930d74d5)
 
 > "This drone drains power from located system. Contains self-cloaking module."  <br><br>
 -30 HP  
@@ -109,7 +125,9 @@ Price 75 / Rarity 4
 
 <br>
 
-- <img src="---"> The Shipwrecker  
+- The Shipwrecker  
+
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/c350dd87-b261-43a2-85f1-935df9fa7985)
 
 > "An extremely destructive heavy explosive. It is controlled by drone system. and will start timer on boarding. on timeout, it will make HUGE explosion, shattering the enemy ship into pieces."  <br><br>
 -120 seconds timer, will be only activated while powered  

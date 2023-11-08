@@ -220,6 +220,12 @@ Price 70 / Rarity 5
 |-|-|-|-|-|-|
 |1|9|2|1|10%|+30%|
 
+|Lose 1 Hull when firing|
+|-|
+
+|Repair 1 Hull when hitting enemy ship|
+|-|
+
 |ID|TNE_LASER_BLOOD|
 |-|-|
 

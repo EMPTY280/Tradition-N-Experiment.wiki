@@ -5,7 +5,7 @@
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced. Unlike other Autocannons, itcan fire only one round at a time due to reduced production cost."  
 
 Price 45 / Rarity 0   
-|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|Breach Chance|
+|Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
 |1|10|1|2|10|20%|
 
@@ -19,7 +19,7 @@ Price 45 / Rarity 0
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced."  
 
 Price 60 / Rarity 2   
-|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|Breach Chance|
+|Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
 |2|14|2|2|10|20%|
 
@@ -34,7 +34,7 @@ Price 60 / Rarity 2
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced."  
 
 Price 80 / Rarity 3   
-|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|Breach Chance|
+|Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
 |3|17|2|3|10|30%|
 
@@ -49,11 +49,106 @@ Price 80 / Rarity 3
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced."  
 
 Price 100 / Rarity 4   
-|Power|Charge Time|Shots|Base Hull Damage|Shield Pierce|Breach Chance|
+|Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
 |4|20|2|4|10|40%|
 
 |ID|TNE_AUTOCANNON_3|
+|-|-|
+
+<br>
+
+## 'PolarStar' Lv. 1
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/0f2ae13c-7378-4503-a2f3-bb8359744cb8)
+
+> "A weak laser weapon that fires 2 projectiles. It carries the mark of the Northern Star."  
+>
+> [2 Sectors left to Upgrade]
+
+Price 80 / Rarity 4   
+|Power|Charge Time|Shots|Base Hull Damage|
+|-|-|-|-|
+|2|10|2|1|
+
+|Can be upgraded to|
+|-|
+|'PolarStar' Lv. 2|
+
+|ID|TNE_POLARSTAR_1_0|TNE_POLARSTAR_1_1|TNE_POLARSTAR_1_2|
+|-|-|-|-|
+
+<br>
+
+## 'PolarStar' Lv. 2
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/b70024c3-98b5-499f-8e68-475e756addb8)
+
+> "A laser weapon that fires 3 projectiles. It carries the mark of the Northern Star."  
+>
+> [2 Sectors left to Upgrade]  
+> [Can be Modified]
+
+Price 90 / Rarity 0   
+|Power|Charge Time|Shots|Base Hull Damage|Breach Chance|
+|-|-|-|-|-|
+|2|11|3|1|10%|
+
+|Can be upgraded to|Can be modified to|
+|-|-|
+|'PolarStar' Lv. 3|'MachineGun'|
+
+|ID|TNE_POLARSTAR_2_0|TNE_POLARSTAR_2_1|TNE_POLARSTAR_2_2|
+|-|-|-|-|
+
+<br>
+
+## 'MachineGun'
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/baf24bca-360c-4eba-97d1-ee5b0276fb76)
+
+> "inaccurate, but powerful assault laser weapon that sprays 5 projectiles."  
+
+Price 90 / Rarity 0   
+|Power|Charge Time|Shots|Base Hull Damage|Radius|
+|-|-|-|-|-|
+|2|16|5|1|100|
+
+|ID|TNE_MACHINEGUN|
+|-|-|
+
+<br>
+
+## 'PolarStar' Lv. 3
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/41bd6586-2535-49ba-a860-d20cfecc227a)
+
+> "A powerful laser weapon that fires 5 projectiles. It carries the mark of the Northern Star."  
+>
+> [3 Sectors left to Upgrade]  
+> [Can be Modified]
+
+Price 100 / Rarity 0   
+|Power|Charge Time|Shots|Base Hull Damage|Fire Chance|Breach Chance|
+|-|-|-|-|-|-|
+|3|15|5|1|10%|20%|
+
+|Can be upgraded to|Can be modified to|
+|-|-|
+|'Spur'|'Snake'|
+
+|ID|TNE_POLARSTAR_3_0|TNE_POLARSTAR_3_1|TNE_POLARSTAR_3_2|TNE_POLARSTAR_3_3|
+|-|-|-|-|-|
+
+<br>
+
+## 'Snake'
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/322ce0b6-652c-4b4b-b25c-23a455cdeebb)
+
+> "Destructive incendiary weapon that pierces 2 shields and sets fire on hit."  
+
+Price 100 / Rarity 0   
+|Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Fire Chance|Accuracy Bonus|
+|-|-|-|-|-|-|-|
+|3|14|3|1|2|100%|+10%|
+
+|ID|TNE_SNAKE|
 |-|-|
 
 <br>
@@ -65,7 +160,7 @@ Price 100 / Rarity 4
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
 Price 50 / Rarity 2   
-|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Pierce|Accuracy Bonus|
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |----|-|-|-|-|-|-|
 |2|14|1|1|2|10|+10%|
 
@@ -79,7 +174,7 @@ Price 50 / Rarity 2
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
 Price 65 / Rarity 3   
-|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Pierce|Accuracy Bonus|
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |----|-|-|-|-|-|-|
 |3|17|1|1|3|10|+10%|
 
@@ -106,6 +201,21 @@ Price 70 / Rarity 2
 
 <br>
 
+## 'Spur'
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fab8de6b-8fdf-4dec-8d14-831f11110b20)
+
+> "Final form of the PolarStar. Fires devastating beam that completely ignores ALL shields. Damage increases as it charged."  
+
+Price 110 / Rarity 0  
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Total System Damage|Shield Piercing|Fire Chance|Breach Chance|
+|----|-|-|-|-|-|-|-|-|
+|4|10 ~ 22|105|35|1 ~ 3|2 ~ 4|10|10% ~ 30%|30% ~ 50%|
+
+|ID|TNE_POLARSTAR_4|
+|-|-|
+
+<br>
+
 # Focus Weapons
 ## 'Ulu' Pinpoint
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/20464e5f-2185-4c6a-becf-94bd0dd6c59c)
@@ -113,7 +223,7 @@ Price 70 / Rarity 2
 > "A Focus weapon that freezes targeted rooms. does lower damage than standard Pinpoints, but pierces 1 shield."  
 
 Price 45 / Rarity 1  
-|Power|Charge Time|Base Hull Damage|Total Crew Damage|Shield Pierce|Breach Chance|Stun Chance|
+|Power|Charge Time|Base Hull Damage|Total Crew Damage|Shield Piercing|Breach Chance|Stun Chance|
 |----|-|-|-|-|-|-|
 |1|12|1|30|1|40%|100% (5 Sec)|
 
@@ -141,6 +251,48 @@ Price 120 / Rarity 5
 <br>
 
 # Bomb Weapons
+
+## Blackout Bomb
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/77b07ef0-aa7b-438e-89ea-8eeaf3b6e462)
+
+> "Self-teleporting explosive that does minor damage and spreads perception-disrupting nanomachines. Nanomachines will remain for 25 seconds. Can target your own ship."  
+
+Price 50 / Rarity 2   
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
+|----|-|-|-|-|-|
+|1|14|1|1|1|+30%|
+
+|Effect target|Duration|Movespeed|Repair|Man system|Damage taken|Detect Lifeforms|Revealing rooms|
+|-|-|-|-|-|-|-|-|
+|Room|25|-30%|Disable|Disable|+20%|Disable|Disable|
+
+|ID|TNE_BOMB_BLACKOUT|
+|-|-|
+
+<br>
+
+## Acid Bomb
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/a22439e2-a377-408d-b5fb-522e8c324824)
+
+> "Self-teleporting explosive that sprays acidic fluid. Can target your own ship."  
+
+Price 70 / Rarity 3   
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
+|----|-|-|-|-|-|
+|2|18|1|1|0|+30%|
+
+|Effect target|Duration|Damage over time|Repair speed|
+|-|-|-|-|
+|Room|25|-2|-25%|
+
+|Erosion Damage|Duration|Erosion Speed|
+|-|-|-|
+|4|25|1|
+
+|ID|TNE_BOMB_ACID|
+|-|-|
+
+<br>
 
 # Particle Weapons
 
@@ -277,7 +429,7 @@ Price 50 / Rarity 5
 |----|-|-|-|-|
 |1|80|60 (75%)|Remove ion effect|80 (100%)|
 
-|ID|TNE_EX_TELEPORTER|
+|ID|TNE_EX_ION_STABILIZER|
 |-|-|
 
 <br>
@@ -294,7 +446,7 @@ Price 50 / Rarity 5
 > ""  
 
 Price 0 / Rarity 0   
-|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Fire Radius|Shield Pierce|Fire Chance|Breach Chance|Accuracy Bonus|
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Radius|Shield Piercing|Fire Chance|Breach Chance|Accuracy Bonus|
 |----|-|-|-|-|-|-|-|-|-|
 |0|0|0|0|0|0|0|0|0|0|
 

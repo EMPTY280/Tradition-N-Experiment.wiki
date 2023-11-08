@@ -171,6 +171,60 @@ Price 120 / Rarity 5
 
 <br>
 
+## 'Sasha'
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/66e79bca-4c6b-4801-97ed-39e6f457e292)
+
+> "A special Chain Laser that increases the number of shots each fire."  
+
+Price 110 / Rarity 5   
+|Power|Charge Time|Shots|Base Hull Damage|Fire Chance|
+|-|-|-|-|-|
+|3|14|3|3|10%|
+
+|Chain Effect Type|Amount|Max|
+|-|-|-|
+|Shots|+1|3|
+
+|ID|TNE_LASER_SASHA|
+|-|-|
+
+<br>
+
+## 'Frontier' Scatter Laser
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/22341e49-cf44-4355-baa3-edb56a00b880)
+
+> "A Laser weapon that sprays inaccurate projectiles. Taking hull damage makes next shot Critical Hit.
+>
+>Critical Hit: Does double damage, +1 ion damage."  
+
+Price 90 / Rarity 5   
+|Power|Charge Time|Shots|Base Hull Damage|Radius|Fire Chance|
+|-|-|-|-|-|-|
+|2|11|3|1|45|10%|
+
+|On taking hull damage : Next shot does x2 damage and +1 ion damage|
+|-|
+
+|ID|TNE_LASER_FRONTIER|
+|-|-|
+
+<br>
+
+## 'Blutsauger'
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/8b255e12-b814-4586-8367-5943e385d4ff)
+
+> "A Laser weapon that repairs your ship by 1 point on every projectile hit. Requires 1 hull point to fire."  
+
+Price 70 / Rarity 5   
+|Power|Charge Time|Shots|Base Hull Damage|Fire Chance|Accuracy Bonus|
+|-|-|-|-|-|-|
+|1|9|2|1|10%|+30%|
+
+|ID|TNE_LASER_BLOOD|
+|-|-|
+
+<br>
+
 # Missile Weapons
 ## 'Icarus' Railgun
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3a52dc17-a6a9-411e-8af8-4c5554e5afb8)
@@ -251,6 +305,43 @@ Price 110 / Rarity 0
 
 <br>
 
+## Excreta Beam
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/8ffd5eaf-268b-4e3d-b733-a5bc107bc94e)
+
+> "Fires stream of disgusting fluid, causing enemies to lose WILL TO LIVE so making them take 50% more damage from ALL sources for 20 seconds."  
+
+Price 60 / Rarity 5  
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Total Crew Damage|Shield Piercing|  
+|----|-|-|-|-|-|-|
+|1|13|120|5|0|15|2|
+
+|Effect target|Duration|Damage Taken|
+|-|-|-|
+|ALL Crews and Drones|20|x1.5|
+
+|ID|TNE_BEAM_PISS|
+|-|-|
+
+<br>
+
+## 'Sapper' Beam
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/1185b540-88d8-4b28-ac05-235f7429ca64)
+
+> "A special Beam that can disrupt shields. It can instantly remove shields that is less than or equal to 2 layers."  
+
+Price 80 / Rarity 5  
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Total System Damage|Shield Piercing|  
+|----|-|-|-|-|-|-|
+|2|15|75|5|0|2|2|
+
+|On Hit Shield : Removes shields less than or equal to 2 layers|
+|-|
+
+|ID|TNE_BEAM_SAPPER|
+|-|-|
+
+<br>
+
 # Focus Weapons
 ## 'Ulu' Pinpoint
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/20464e5f-2185-4c6a-becf-94bd0dd6c59c)
@@ -299,7 +390,7 @@ Price 50 / Rarity 2
 
 |Effect Target|Duration|Move Speed|Repair|Man System|Damage Taken|Detect Lifeforms|Revealing Rooms|
 |-|-|-|-|-|-|-|-|
-|Room|25|-30%|Disable|Disable|+20%|Disable|Disable|
+|Room (Except drones)|25|-30%|Disable|Disable|+20%|Disable|Disable|
 
 |ID|TNE_BOMB_BLACKOUT|
 |-|-|
@@ -341,7 +432,7 @@ Price 65 / Rarity 5
 
 |Effect target|Duration|Move Speed|Damage Taken|Combat|Sabotage|
 |-|-|-|-|-|-|
-|Allies|10|+50%|x0%|Disable|Disable|
+|Allies|10|+50%|x0|Disable|Disable|
 
 |ID|TNE_BOMB_ATOMIC|
 |-|-|

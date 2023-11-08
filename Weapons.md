@@ -360,7 +360,7 @@ Price 100 / Rarity 5
 
 |Chain Effect Type|Amount|Max|
 |-|-|-|
-|Cooldown|0.15|4|
+|Cooldown|-0.15|4|
 
 |ID|TNE_BOMB_QUICK|
 |-|-|

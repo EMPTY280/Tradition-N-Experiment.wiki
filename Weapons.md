@@ -250,6 +250,38 @@ Price 120 / Rarity 0
 
 <br>
 
+## External Matter Transporter  
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/2f112d3d-85a0-4115-b4e8-ecac9d43fc77)
+
+> "An assistance equipment mounted on weapon system, sends allies in weapon system to targeted room after short delay. Crew manning weapon system will be excepted from transportation target. Can target your own ship.  
+> 
+> Important: If you target your own ship's weapon system, returns ALL of your crews in enemy ship to your weapon system."  
+
+Price 100 / Rarity 4  
+|Power|Max Charge|Charge On Jump|Effect|Effect Cost|
+|----|-|-|-|-|
+|2|20|20 (100%)|Teleport crew|20 (100%)|
+
+|ID|TNE_EX_TELEPORTER|
+|-|-|
+
+<br>
+
+## External Ion Stabilizer  
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/da0f5287-32ed-4136-a159-2f4f4274c007)
+
+> "An assistance equipment mounted on weapon system, removes ion effect on targeted system after short delay. Can (and Must) target your own ship."  
+
+Price 50 / Rarity 5  
+|Power|Max Charge|Charge On Jump|Effect|Effect Cost|
+|----|-|-|-|-|
+|1|80|60 (75%)|Remove ion effect|80 (100%)|
+
+|ID|TNE_EX_TELEPORTER|
+|-|-|
+
+<br>
+
 
 
 

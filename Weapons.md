@@ -153,6 +153,24 @@ Price 100 / Rarity 0
 
 <br>
 
+## Tachyon Laser
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/800daba0-893a-4cb5-8032-e54c6d0dc1df)
+
+> "A high-end laser weapon that fires a projectile Faster-Than-Light. It not only ignores common shields, also energy shields!"  
+
+Price 120 / Rarity 5   
+|Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
+|-|-|-|-|-|-|
+|3|17|1|3|10|+100%|
+
+|Ignores energy shields|
+|-|
+
+|ID|TNE_LASER_TACHYON|
+|-|-|
+
+<br>
+
 # Missile Weapons
 ## 'Icarus' Railgun
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3a52dc17-a6a9-411e-8af8-4c5554e5afb8)
@@ -182,6 +200,23 @@ Price 65 / Rarity 3
 |-|-|
 <br>
 
+## Junk Bazooka
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/f1c4a3b9-eed7-4df7-b8a4-2db5e913eed0)
+
+> "A Missile weapon that fires 3 missiles at once. Each projectiles will be fired with small spread."  
+
+Price 85 / Rarity 5   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Fire Chance|Breach Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|3|10|2|3|1|10|20%|20%|+10%|
+
+|x2 damage on systemless rooms|
+|-|
+
+|ID|TNE_JUNK_BAZOOKA|
+|-|-|
+<br>
+
 # Beam Weapons
 ## 'Kakivak' Beam
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fbd343b0-154e-44e6-a9ed-54ef3735c312)
@@ -189,9 +224,9 @@ Price 65 / Rarity 3
 > "A Beam weapon that freezes targeted rooms."  
 
 Price 70 / Rarity 2  
-|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Total Crew Damage|Breach Chance|Stun Chance|
-|----|-|-|-|-|-|-|-|
-|2|17|75|5|1|30|30%|100% (3 Sec)|
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Radius|Total Crew Damage|Breach Chance|Stun Chance|
+|----|-|-|-|-|-|-|-|-|
+|2|17|75|5|1|45|30|30%|100% (3 Sec)|
 
 |Locks down room upon impact|
 |-|
@@ -262,7 +297,7 @@ Price 50 / Rarity 2
 |----|-|-|-|-|-|
 |1|14|1|1|1|+30%|
 
-|Effect target|Duration|Movespeed|Repair|Man system|Damage taken|Detect Lifeforms|Revealing rooms|
+|Effect Target|Duration|Move Speed|Repair|Man System|Damage Taken|Detect Lifeforms|Revealing Rooms|
 |-|-|-|-|-|-|-|-|
 |Room|25|-30%|Disable|Disable|+20%|Disable|Disable|
 
@@ -281,7 +316,7 @@ Price 70 / Rarity 3
 |----|-|-|-|-|-|
 |2|18|1|1|0|+30%|
 
-|Effect target|Duration|Damage over time|Repair speed|
+|Effect Target|Duration|Damage over Time|Repair Speed|
 |-|-|-|-|
 |Room|25|-2|-25%|
 
@@ -290,6 +325,44 @@ Price 70 / Rarity 3
 |4|25|1|
 
 |ID|TNE_BOMB_ACID|
+|-|-|
+
+<br>
+
+## 'Atomic Punch'
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/2cdcef25-6adf-4b16-9a15-7ba15b0447d4)
+
+> "This stimulant launcher is fulla radiation, which is pretty great for givin' people superpowers. It makes allied crews move 50% faster and invulnerable to ALL damage, but cannot fight and sabotage. Can target your own ship."  
+
+Price 65 / Rarity 5   
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
+|----|-|-|-|-|-|
+|0|16|1|1|0|+30%|
+
+|Effect target|Duration|Move Speed|Damage Taken|Combat|Sabotage|
+|-|-|-|-|-|-|
+|Allies|10|+50%|x0%|Disable|Disable|
+
+|ID|TNE_BOMB_ATOMIC|
+|-|-|
+
+<br>
+
+## Quick Bomb Launcher
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/e5d3d927-5b0c-4352-9d65-476bb57959d4)
+
+> "A Preemptive Bomb Launcher that can be fired 4 times. Can target your own ship."  
+
+Price 100 / Rarity 5   
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Accuracy Bonus|Free Missile Chance|
+|----|-|-|-|-|-|-|-|
+|0|0.5|1|1|1|30|+30%|33%|
+
+|Chain Effect Type|Amount|Max|
+|-|-|-|
+|Cooldown|0.15|4|
+
+|ID|TNE_BOMB_QUICK|
 |-|-|
 
 <br>

@@ -88,6 +88,23 @@ Price 65 / Rarity 3
 <br>
 
 # Beam Weapons
+## 'Kakivak' Beam
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fbd343b0-154e-44e6-a9ed-54ef3735c312)
+
+> "A Beam weapon that freezes targeted rooms."  
+
+Price 70 / Rarity 2  
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Total Crew Damage|Breach Chance|Stun Chance|
+|----|-|-|-|-|-|-|-|
+|2|17|75|5|1|30|30%|100% (3 Sec)|
+
+|Locks down room upon impact|
+|-|
+
+|ID|TNE_BEAM_LOCKDOWN|
+|-|-|
+
+<br>
 
 # Focus Weapons
 ## 'Ulu' Pinpoint
@@ -98,7 +115,7 @@ Price 65 / Rarity 3
 Price 45 / Rarity 1  
 |Power|Charge Time|Base Hull Damage|Total Crew Damage|Shield Pierce|Breach Chance|Stun Chance|
 |----|-|-|-|-|-|-|
-|1|12|1|30|1|4|100% (5 Seconds)|
+|1|12|1|30|1|40%|100% (5 Sec)|
 
 |Locks down room upon impact|
 |-|
@@ -128,6 +145,116 @@ Price 120 / Rarity 5
 # Particle Weapons
 
 # External Systems
+## Minor External Recharger
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3d02aea0-217d-4b2d-8a99-9a051b7d44b6)
+
+> "An assistance equipment mounted on weapon system. it recharges other weapon by transmitting its own charge. Minor version is charged very fast, but has lower max charge."  
+
+Price 50 / Rarity 3
+|Power|Max Charge|Active Time|Effect|
+|----|-|-|-|
+|0|5|3 (60%)|Recharge other weapons|
+
+|ID|TNE_EX_RECHARGER_MINOR|
+|-|-|
+
+<br>
+
+## External Recharger MK I
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/563d755f-ac54-4679-b870-8babd83499e6)
+
+> "An assistance equipment mounted on weapon system. it recharges other weapon by transmitting its own charge."  
+
+Price 80 / Rarity 4
+|Power|Max Charge|Active Time|Effect|
+|----|-|-|-|
+|0|10|6 (60%)|Recharge other weapons|
+
+|ID|TNE_EX_RECHARGER_1|
+|-|-|
+
+<br>
+
+## External Recharger MK II
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/c96df64a-e88d-4214-bbde-fb7eb6d5b850)
+
+> "An assistance equipment mounted on weapon system. it recharges other weapon by transmitting its own charge. It is an improved version that has higher max charge."  
+
+Price 110 / Rarity 5
+|Power|Max Charge|Active Time|Effect|
+|----|-|-|-|
+|1|16|8 (50%)|Recharge other weapons|
+
+|ID|TNE_EX_RECHARGER_2|
+|-|-|
+
+<br>
+
+## Minor External Repulsion Field Generator
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/0d521395-27b5-48a9-ada4-df25b65732b8)
+
+> "An assistance equipment mounted on weapon system. it recharges other weapon by draining its own charge. Minor version is charged very fast, but has lower max charge."  
+
+Price 110 / Rarity 3
+|Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
+|----|-|-|-|-|-|
+|0|10|10 (100%)|10 (100%)|Block hull or system damage|10 per 1 damage (100%)|
+
+|ID|TNE_EX_REPEL_MINOR|
+|-|-|
+
+<br>
+
+## External Repulsion Field Generator MK I
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/d52c7b69-e5ad-469d-96fc-f96959d883ea)
+
+> "An assistance equipment mounted on weapon system. it repels damage by draining its own charge."  
+
+Price 80 / Rarity 4
+|Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
+|----|-|-|-|-|-|
+|0|60|20 (33.3%)|20 (33.3%)|Block hull or system damage|20 per 1 damage (33.3%)|
+
+|ID|TNE_EX_REPEL_1|
+|-|-|
+
+<br>
+
+## External Repulsion Field Generator MK II
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fb7ce0b0-9ff9-4255-a1a8-7ca064120343)
+
+> "An assistance equipment mounted on weapon system. it repels damage by draining its own charge. It is an improved version that has higher max charge."  
+
+Price 120 / Rarity 5
+|Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
+|----|-|-|-|-|-|
+|1|100|20 (20%)|40 (40%)|Block hull or system damage|20 per 1 damage (20%)|
+
+|ID|TNE_EX_REPEL_2|
+|-|-|
+
+<br>
+
+## Overcharged External Repulsion Field Generator  
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/48c9fcdc-4f40-4287-ad2a-91a038d6f85d)
+
+> "An assistance equipment mounted on weapon system. it repels damage by draining its own charge. It is an modified version that is fully charged on jump."  
+
+Price 120 / Rarity 0  
+|Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
+|----|-|-|-|-|-|
+|1|100|20 (20%)|100 (100%)|Block hull or system damage|20 per 1 damage (20%)|
+
+|ID|TNE_EX_REPEL_OVER|
+|-|-|
+
+<br>
+
+
+
+
+
+
 
 
 ## "NAME"

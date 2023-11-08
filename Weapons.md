@@ -369,6 +369,23 @@ Price 100 / Rarity 5
 
 # Particle Weapons
 
+## Afterburner
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/663a6840-68c2-4e7e-8396-ba9747ea6f42)
+
+> "A special Particle Accelerator that charges other weapons when fired. Other Afterburners will be excluded from charge."  
+
+Price 80 / Rarity 5   
+|Power|Charge Time|Shots|Total System Damage|Radius|Fire Chance|  
+|----|-|-|-|-|-|
+|2|14|3|1|35|100%|
+
+|When firing, charges other weapons by 15%|
+|-|
+
+|ID|TNE_PARTICLE_AFTERBURNER|
+|-|-|
+<br>
+
 # External Systems
 ## Minor External Recharger
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3d02aea0-217d-4b2d-8a99-9a051b7d44b6)

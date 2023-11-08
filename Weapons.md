@@ -242,6 +242,9 @@ Price 50 / Rarity 2
 |----|-|-|-|-|-|-|
 |2|14|1|1|2|10|+10%|
 
+|On hit Shield : Do 2 damage to Shields|
+|-|
+
 |ID|TNE_RAILGUN_1|
 |-|-|
 <br>
@@ -255,6 +258,9 @@ Price 65 / Rarity 3
 |Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |----|-|-|-|-|-|-|
 |3|17|1|1|3|10|+10%|
+
+|On hit Shield : Do 3 damage to Shields|
+|-|
 
 |ID|TNE_RAILGUN_2|
 |-|-|

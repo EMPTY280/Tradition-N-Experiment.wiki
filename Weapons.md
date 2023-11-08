@@ -354,7 +354,7 @@ Price 80 / Rarity 5
 
 <br>
 
-# Focus Weapons
+# Pinpoint Weapons
 ## 'Ulu' Pinpoint
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/20464e5f-2185-4c6a-becf-94bd0dd6c59c)
 

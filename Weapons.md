@@ -358,7 +358,7 @@ Price 80 / Rarity 5
 ## 'Ulu' Pinpoint
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/20464e5f-2185-4c6a-becf-94bd0dd6c59c)
 
-> "A Focus weapon that freezes targeted rooms. does lower damage than standard Pinpoints, but pierces 1 shield."  
+> "A Pinpoint weapon that freezes targeted rooms. does lower damage than standard Pinpoints, but pierces 1 shield."  
 
 Price 45 / Rarity 1  
 |Power|Charge Time|Base Hull Damage|Total Crew Damage|Shield Piercing|Breach Chance|Stun Chance|

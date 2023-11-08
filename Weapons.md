@@ -614,39 +614,3 @@ Price 50 / Rarity 5
 |-|-|
 
 <br>
-
-
-
-
-
-
-
-
-## "NAME"
-
-> ""  
-
-Price 0 / Rarity 0   
-|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Radius|Shield Piercing|Fire Chance|Breach Chance|Accuracy Bonus|
-|----|-|-|-|-|-|-|-|-|-|
-|0|0|0|0|0|0|0|0|0|0|
-
-|Chain Effect Type|Amount|Max|
-|-|-|-|
-|Cooldow/Damage/Shots|0|0|
-
-|Ignores energy shields|
-|-|
-
-|Locks down room upon impact|
-|-|
-
-|x2 damage on systemless rooms|
-|-|
-
-|ID|---|
-|-|-|
-
-<br>
-
-(WIP)

@@ -104,12 +104,12 @@ Price 90 / Rarity 0
 ## 'MachineGun'
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/baf24bca-360c-4eba-97d1-ee5b0276fb76)
 
-> "inaccurate, but powerful assault laser weapon that sprays 5 projectiles."  
+> "An inaccurate assault laser weapon that sprays 4 projectiles."  
 
 Price 90 / Rarity 0   
 |Power|Charge Time|Shots|Base Hull Damage|Radius|
 |-|-|-|-|-|
-|2|16|5|1|100|
+|2|16|4|1|100|
 
 |ID|TNE_MACHINEGUN|
 |-|-|

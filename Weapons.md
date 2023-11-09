@@ -109,7 +109,7 @@ Price 90 / Rarity 0
 Price 90 / Rarity 0   
 |Power|Charge Time|Shots|Base Hull Damage|Radius|
 |-|-|-|-|-|
-|2|16|4|1|100|
+|2|14|4|1|100|
 
 |ID|TNE_MACHINEGUN|
 |-|-|

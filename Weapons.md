@@ -63,7 +63,7 @@ Price 100 / Rarity 4
 
 > "A weak laser weapon that fires 2 projectiles. It carries the mark of the Northern Star."  
 >
-> [2 Sectors left to Upgrade]
+> [Travel 2 Sectors to Upgrade]
 
 Price 80 / Rarity 4   
 |Power|Charge Time|Shots|Base Hull Damage|
@@ -84,7 +84,7 @@ Price 80 / Rarity 4
 
 > "A laser weapon that fires 3 projectiles. It carries the mark of the Northern Star."  
 >
-> [2 Sectors left to Upgrade]  
+> [Travel 2 Sectors to Upgrade]  
 > [Can be Modified]
 
 Price 90 / Rarity 0   
@@ -121,7 +121,7 @@ Price 90 / Rarity 0
 
 > "A powerful laser weapon that fires 5 projectiles. It carries the mark of the Northern Star."  
 >
-> [3 Sectors left to Upgrade]  
+> [Travel 3 Sectors to Upgrade]  
 > [Can be Modified]
 
 Price 100 / Rarity 0   

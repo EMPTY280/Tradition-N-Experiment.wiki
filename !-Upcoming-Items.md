@@ -7,7 +7,7 @@
 Priority: Shields > Engines > Weapons > Random  
 
 
-Price 95 / Rarity 4  
+Price 90 / Rarity 4  
 |Power|Speed|Damage|Shield Piercing|Breach Chance|
 |----|-|-|-|-|
 |3|18|1|1|10%|

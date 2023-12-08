@@ -457,9 +457,9 @@ Price 65 / Rarity 5
 > "A Preemptive Bomb Launcher that can be fired 4 times. Can target your own ship."  
 
 Price 100 / Rarity 5   
-|Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Accuracy Bonus|Free Missile Chance|
-|----|-|-|-|-|-|-|-|
-|0|0.5|1|1|1|30|+30%|33%|
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|Free Missile Chance|
+|----|-|-|-|-|-|-|-|-|
+|0|0.5|1|1|1|30|30%|+30%|33%|
 
 |Chain Effect Type|Amount|Max|
 |-|-|-|

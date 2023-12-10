@@ -59,7 +59,7 @@ Reload: 1500 MS
 Price 70 / Rarity 4  
 |Power|Target|Speed|
 |----|-|-|
-|2|All Projectiles|15|
+|3|All Projectiles|15|
 
 |Charges Energy Shield on detecting enemy shots|
 |-|

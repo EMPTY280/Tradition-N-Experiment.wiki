@@ -283,6 +283,26 @@ Price 85 / Rarity 5
 |-|-|
 <br>
 
+## 'Erebus' Missiles
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/ef339a06-2d06-4890-aba8-0c9ce8c4dca5)
+
+> "This Missile rips breach and burns out all oxygen in the room upon impact."  
+
+Price 70 / Rarity 4   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|2|16|1|1|3|10|100%|20% (3 Sec)|+10%|
+
+|x2 damage on systemless rooms|
+|-|
+
+|Absorbs all oxygen in room on impact|
+|-|
+
+|ID|TNE_MISSILES_BREACH|
+|-|-|
+<br>
+
 # Beam Weapons
 ## 'Kakivak' Beam
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fbd343b0-154e-44e6-a9ed-54ef3735c312)

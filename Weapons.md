@@ -509,6 +509,46 @@ Price 80 / Rarity 5
 |-|-|
 <br>
 
+## Electron Accelerator MK I
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/ab23d7f5-3899-4859-adeb-afdc9a7b1c68)
+
+> "Shoots electrons which do no damage but remove shields effectively. Does double damage to energy shields."  
+
+Price 60 / Rarity 3   
+|Power|Charge Time|Shots|Radius|Fire Chance|Accuracy Bonus|  
+|----|-|-|-|-|-|
+|1|13|3|35|20%|+10%|
+
+|Does 1 Damage to shields|
+|-|  
+
+|Does 2 Damage to energy shields|
+|-|
+
+|ID|TNE_ELECTRON_1|
+|-|-|
+<br>
+
+## Electron Accelerator MK II
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3225e2c7-4079-4e71-a765-a9837ed62f2d)
+
+> "Shoots electrons which do no damage but remove shields effectively. Does double damage to energy shields."  
+
+Price 80 / Rarity 4   
+|Power|Charge Time|Shots|Radius|Fire Chance|Accuracy Bonus|  
+|----|-|-|-|-|-|
+|2|15|5|38|20%|+10%|
+
+|Does 1 Damage to shields|
+|-|  
+
+|Does 2 Damage to energy shields|
+|-|
+
+|ID|TNE_ELECTRON_2|
+|-|-|
+<br>
+
 # External Systems
 ## Minor External Recharger
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3d02aea0-217d-4b2d-8a99-9a051b7d44b6)

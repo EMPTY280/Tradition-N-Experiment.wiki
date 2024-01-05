@@ -230,7 +230,7 @@ Price 75 / Rarity 4
 Price 130 / Rarity 5  
 |Power|
 |----|
-|4|
+|3|
 
 |ID|TNE_SHIPWRECKER|
 |-|-|

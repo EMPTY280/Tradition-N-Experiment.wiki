@@ -8,9 +8,9 @@ Priority: Shields > Engines > Weapons > Random
 
 
 Price 90 / Rarity 4  
-|Power|Speed|Damage|Shield Piercing|Breach Chance|
-|----|-|-|-|-|
-|3|18|1|1|10%|
+|Power|Speed|Damage|Breach Chance|
+|----|-|-|-|
+|3|25|1|10%|
 
 |Targets specific systems in order : Shields > Engines > Weapons > Random Rooms|
 |-|
@@ -27,9 +27,9 @@ Price 90 / Rarity 4
 > "[Current Target: Shields] A drone that focuses to attack the designated systems. If the target is completely destroyed, it will attack a random rooms."  <br>
 
 Price 90 / Rarity 4  
-|Power|Speed|Damage|Fire Chance|
-|----|-|-|-|
-|3|25|1|10%|
+|Power|Speed|Damage|Shield Piercing|Fire Chance|
+|----|-|-|-|-|
+|3|18|1|1|10%|
 
 |Can set target system at toggle menu|
 |-|

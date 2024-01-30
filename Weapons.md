@@ -7,7 +7,7 @@
 Price 45 / Rarity 0   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
-|1|10|1|2|10|20%|
+|1|10|1|2|10|30%|
 
 |ID|TNE_AUTOCANNON_0|
 |-|-|
@@ -18,10 +18,10 @@ Price 45 / Rarity 0
 
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced."  
 
-Price 60 / Rarity 2   
+Price 50 / Rarity 2   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
-|2|14|2|2|10|20%|
+|2|13|2|2|10|30%|
 
 |ID|TNE_AUTOCANNON_1|
 |-|-|
@@ -33,10 +33,10 @@ Price 60 / Rarity 2
 
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced."  
 
-Price 80 / Rarity 3   
+Price 75 / Rarity 3   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
-|3|17|2|3|10|30%|
+|3|15|2|3|10|40%|
 
 |ID|TNE_AUTOCANNON_2|
 |-|-|
@@ -48,10 +48,10 @@ Price 80 / Rarity 3
 
 > "An old-tech weapon that fires physical projectiles. Pierces ALL shields but deals reduced damage by same number of shield it pierced."  
 
-Price 100 / Rarity 4   
+Price 90 / Rarity 4   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Breach Chance|
 |-|-|-|-|-|-|
-|4|20|2|4|10|40%|
+|4|18|2|4|10|50%|
 
 |ID|TNE_AUTOCANNON_3|
 |-|-|
@@ -158,7 +158,7 @@ Price 100 / Rarity 0
 
 > "A high-end laser weapon that fires a projectile Faster-Than-Light. It not only ignores common shields, also energy shields!"  
 
-Price 120 / Rarity 5   
+Price 100 / Rarity 5   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |-|-|-|-|-|-|
 |3|17|1|3|10|+100%|
@@ -176,7 +176,7 @@ Price 120 / Rarity 5
 
 > "A special Chain Laser that increases the number of shots each fire."  
 
-Price 110 / Rarity 5   
+Price 80 / Rarity 5   
 |Power|Charge Time|Shots|Base Hull Damage|Fire Chance|
 |-|-|-|-|-|
 |3|14|3|3|10%|
@@ -197,7 +197,7 @@ Price 110 / Rarity 5
 >
 >Critical Hit: Does double damage, +1 ion damage."  
 
-Price 90 / Rarity 5   
+Price 75 / Rarity 5   
 |Power|Charge Time|Shots|Base Hull Damage|Radius|Fire Chance|
 |-|-|-|-|-|-|
 |2|11|3|1|45|10%|
@@ -237,7 +237,7 @@ Price 70 / Rarity 5
 
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
-Price 50 / Rarity 2   
+Price 40 / Rarity 2   
 |Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |----|-|-|-|-|-|-|
 |2|14|1|1|2|10|+10%|
@@ -254,7 +254,7 @@ Price 50 / Rarity 2
 
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
-Price 65 / Rarity 3   
+Price 55 / Rarity 3   
 |Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |----|-|-|-|-|-|-|
 |3|17|1|1|3|10|+10%|
@@ -398,7 +398,7 @@ Price 45 / Rarity 1
 
 > "A capacitor modified, powerful Pinpoint. Does massive damage on full charge, but also can be shot faster to deal weak damage."  
 
-Price 120 / Rarity 5   
+Price 100 / Rarity 5   
 |Power|Charge Time|Base Hull Damage|Breach Chance|
 |----|-|-|-|
 |4|8 ~ 32|2 ~ 8|20% ~ 80%|
@@ -434,10 +434,10 @@ Price 50 / Rarity 2
 
 > "Self-teleporting explosive that sprays acidic fluid. Can target your own ship."  
 
-Price 70 / Rarity 3   
+Price 60 / Rarity 3   
 |Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
 |----|-|-|-|-|-|
-|2|18|1|1|0|+30%|
+|1|14|1|1|0|+30%|
 
 |Effect Target|Duration|Damage over Time|Repair Speed|
 |-|-|-|-|
@@ -457,10 +457,10 @@ Price 70 / Rarity 3
 
 > "This stimulant launcher is fulla radiation, which is pretty great for givin' people superpowers. It makes allied crews move 50% faster and invulnerable to ALL damage, but cannot fight and sabotage. Can target your own ship."  
 
-Price 65 / Rarity 5   
+Price 50 / Rarity 5   
 |Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
 |----|-|-|-|-|-|
-|0|16|1|1|0|+30%|
+|0|10|1|1|0|+30%|
 
 |Effect target|Duration|Move Speed|Damage Taken|Combat|Sabotage|
 |-|-|-|-|-|-|
@@ -479,7 +479,7 @@ Price 65 / Rarity 5
 Price 100 / Rarity 5   
 |Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|Free Missile Chance|
 |----|-|-|-|-|-|-|-|-|
-|0|0.5|1|1|1|30|50%|+30%|50%|
+|0|0.5|1|1|1|30|50%|+100%|50%|
 
 |Chain Effect Type|Amount|Max|
 |-|-|-|
@@ -514,7 +514,7 @@ Price 80 / Rarity 5
 
 > "Shoots electrons which do no damage but remove shields effectively. Does double damage to energy shields."  
 
-Price 60 / Rarity 3   
+Price 50 / Rarity 3   
 |Power|Charge Time|Shots|Radius|Fire Chance|Accuracy Bonus|  
 |----|-|-|-|-|-|
 |1|13|3|35|20%|+10%|
@@ -534,10 +534,10 @@ Price 60 / Rarity 3
 
 > "Shoots electrons which do no damage but remove shields effectively. Does double damage to energy shields."  
 
-Price 80 / Rarity 4   
+Price 70 / Rarity 4   
 |Power|Charge Time|Shots|Radius|Fire Chance|Accuracy Bonus|  
 |----|-|-|-|-|-|
-|2|15|5|38|20%|+10%|
+|2|15|5|38|10%|+10%|
 
 |Does 1 Damage to shields|
 |-|  
@@ -555,7 +555,7 @@ Price 80 / Rarity 4
 
 > "An assistance equipment mounted on weapon system. it recharges other weapon by transmitting its own charge. Minor version is charged very fast, but has lower max charge."  
 
-Price 50 / Rarity 3
+Price 40 / Rarity 3
 |Power|Max Charge|Active Time|Effect|
 |----|-|-|-|
 |0|5|3 (60%)|Recharge other weapons|
@@ -570,7 +570,7 @@ Price 50 / Rarity 3
 
 > "An assistance equipment mounted on weapon system. it recharges other weapon by transmitting its own charge."  
 
-Price 80 / Rarity 4
+Price 70 / Rarity 4
 |Power|Max Charge|Active Time|Effect|
 |----|-|-|-|
 |0|10|6 (60%)|Recharge other weapons|
@@ -585,7 +585,7 @@ Price 80 / Rarity 4
 
 > "An assistance equipment mounted on weapon system. it recharges other weapon by transmitting its own charge. It is an improved version that has higher max charge."  
 
-Price 110 / Rarity 5
+Price 100 / Rarity 5
 |Power|Max Charge|Active Time|Effect|
 |----|-|-|-|
 |1|16|8 (50%)|Recharge other weapons|
@@ -600,7 +600,7 @@ Price 110 / Rarity 5
 
 > "An assistance equipment mounted on weapon system. it recharges other weapon by draining its own charge. Minor version is charged very fast, but has lower max charge."  
 
-Price 110 / Rarity 3
+Price 40 / Rarity 3
 |Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
 |----|-|-|-|-|-|
 |0|10|10 (100%)|10 (100%)|Block hull or system damage|10 per 1 damage (100%)|
@@ -615,7 +615,7 @@ Price 110 / Rarity 3
 
 > "An assistance equipment mounted on weapon system. it repels damage by draining its own charge."  
 
-Price 80 / Rarity 4
+Price 70 / Rarity 4
 |Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
 |----|-|-|-|-|-|
 |0|60|20 (33.3%)|20 (33.3%)|Block hull or system damage|20 per 1 damage (33.3%)|
@@ -630,7 +630,7 @@ Price 80 / Rarity 4
 
 > "An assistance equipment mounted on weapon system. it repels damage by draining its own charge. It is an improved version that has higher max charge."  
 
-Price 120 / Rarity 5
+Price 100 / Rarity 5
 |Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
 |----|-|-|-|-|-|
 |1|100|20 (20%)|40 (40%)|Block hull or system damage|20 per 1 damage (20%)|
@@ -645,7 +645,7 @@ Price 120 / Rarity 5
 
 > "An assistance equipment mounted on weapon system. it repels damage by draining its own charge. It is an modified version that is fully charged on jump."  
 
-Price 120 / Rarity 0  
+Price 100 / Rarity 0  
 |Power|Max Charge|Active Time|Charge On Jump|Effect|Effect Cost|
 |----|-|-|-|-|-|
 |1|100|20 (20%)|100 (100%)|Block hull or system damage|20 per 1 damage (20%)|
@@ -680,7 +680,7 @@ Price 100 / Rarity 4
 Price 50 / Rarity 5  
 |Power|Max Charge|Charge On Jump|Effect|Effect Cost|
 |----|-|-|-|-|
-|1|80|60 (75%)|Remove ion effect|80 (100%)|
+|0|60|60 (100%)|Remove ion effect|80 (100%)|
 
 |ID|TNE_EX_ION_STABILIZER|
 |-|-|

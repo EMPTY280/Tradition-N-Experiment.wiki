@@ -680,7 +680,7 @@ Price 100 / Rarity 4
 Price 50 / Rarity 5  
 |Power|Max Charge|Charge On Jump|Effect|Effect Cost|
 |----|-|-|-|-|
-|0|60|60 (100%)|Remove ion effect|80 (100%)|
+|0|60|60 (100%)|Remove ion effect|60 (100%)|
 
 |ID|TNE_EX_ION_STABILIZER|
 |-|-|

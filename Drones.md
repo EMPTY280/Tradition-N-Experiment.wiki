@@ -56,7 +56,7 @@ Price 90 / Rarity 4
 > "An active Defense Drone which can charge Energy Shields when it detects hostile shots."  <br><br>
 Reload: 1500 MS
 
-Price 70 / Rarity 4  
+Price 80 / Rarity 4  
 |Power|Target|Speed|
 |----|-|-|
 |3|All Projectiles|15|
@@ -185,7 +185,7 @@ Price 70 / Rarity 0
 -Drones and the following species will be immune to the gas:  
 Shells, Lanius, Ghosts, Vampweeds.  
 
-Price 65 / Rarity 3  
+Price 55 / Rarity 3  
 |Power|
 |----|
 |2|
@@ -227,7 +227,7 @@ Price 75 / Rarity 4
 -Cannot do anything, but indestructible.  
 -Evades anti-drone shots, Avoids being targeted by crew  
 
-Price 130 / Rarity 5  
+Price 100 / Rarity 5  
 |Power|
 |----|
 |3|

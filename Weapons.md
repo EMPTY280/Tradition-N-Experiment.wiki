@@ -390,7 +390,7 @@ Price 45 / Rarity 1
 
 <br>
 
-## 'Estoc' Pinpoint
+## 'Katar' Pinpoint
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3f72b310-d6b0-4be6-bb99-aedb04700aac)
 
 > "A capacitor modified, powerful Pinpoint. Does massive damage on full charge, but also can be shot faster to deal weak damage."  

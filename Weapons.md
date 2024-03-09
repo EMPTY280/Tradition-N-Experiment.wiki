@@ -293,9 +293,6 @@ Price 70 / Rarity 4
 |----|-|-|-|-|-|-|-|-|
 |2|16|1|1|3|10|100%|20% (3 Sec)|+10%|
 
-|x2 damage on systemless rooms|
-|-|
-
 |Absorbs all oxygen in room on impact|
 |-|
 
@@ -437,11 +434,11 @@ Price 50 / Rarity 2
 Price 60 / Rarity 3   
 |Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
 |----|-|-|-|-|-|
-|1|14|1|1|0|+30%|
+|1|13|1|1|0|+30%|
 
 |Effect Target|Duration|Damage over Time|Repair Speed|
 |-|-|-|-|
-|Room|25|-2|-25%|
+|Room|25|-4|-25%|
 
 |Erosion Damage|Duration|Erosion Speed|
 |-|-|-|
@@ -476,7 +473,7 @@ Price 50 / Rarity 5
 
 > "A Preemptive Bomb Launcher that can be fired 4 times. Can target your own ship."  
 
-Price 100 / Rarity 5   
+Price 90 / Rarity 5   
 |Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|Free Missile Chance|
 |----|-|-|-|-|-|-|-|-|
 |0|0.5|1|1|1|30|50%|+100%|50%|
@@ -595,7 +592,7 @@ Price 100 / Rarity 5
 
 <br>
 
-## Minor External Repulsion Field Generator
+## Minor External Repulsor
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/0d521395-27b5-48a9-ada4-df25b65732b8)
 
 > "An assistance equipment mounted on weapon system. it recharges other weapon by draining its own charge. Minor version is charged very fast, but has lower max charge."  
@@ -610,7 +607,7 @@ Price 40 / Rarity 3
 
 <br>
 
-## External Repulsion Field Generator MK I
+## External Repulsor MK I
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/d52c7b69-e5ad-469d-96fc-f96959d883ea)
 
 > "An assistance equipment mounted on weapon system. it repels damage by draining its own charge."  
@@ -625,7 +622,7 @@ Price 70 / Rarity 4
 
 <br>
 
-## External Repulsion Field Generator MK II
+## External Repulsor MK II
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fb7ce0b0-9ff9-4255-a1a8-7ca064120343)
 
 > "An assistance equipment mounted on weapon system. it repels damage by draining its own charge. It is an improved version that has higher max charge."  
@@ -640,7 +637,7 @@ Price 100 / Rarity 5
 
 <br>
 
-## Overcharged External Repulsion Field Generator  
+## Overcharged External Repulsor  
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/48c9fcdc-4f40-4287-ad2a-91a038d6f85d)
 
 > "An assistance equipment mounted on weapon system. it repels damage by draining its own charge. It is an modified version that is fully charged on jump."  

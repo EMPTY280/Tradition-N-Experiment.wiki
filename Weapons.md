@@ -487,6 +487,143 @@ Price 90 / Rarity 5
 
 <br>
 
+# Grenade Launcher
+
+## Grenade Launcher MK I
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fe3870c5-0cfb-421f-b113-008d1bf5b0cb)
+
+> "Grenade spreads fragments on impact, dealing extra damage to close rooms."  
+
+Price 50 / Rarity 3   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|1|13.5|1|1|1|10|30%|50% (3 Sec)|+10%|
+
+|Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
+|-|-|-|-|-|-|
+|3|66|1|15|30%|100%|
+
+|ID|TNE_GRENADE_1|
+|-|-|
+
+<br>
+
+## Grenade Launcher MK II
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/ba942c87-1663-40ce-ad9f-4b4957d20420)
+
+> "Grenade spreads fragments on impact, dealing extra damage to close rooms."  
+
+Price 60 / Rarity 4   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|2|16|1|1|1|10|40%|50% (3 Sec)|+10%|
+
+|Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
+|-|-|-|-|-|-|
+|5|84|1|15|30%|100%|
+
+|ID|TNE_GRENADE_2|
+|-|-|
+
+<br>
+
+## Fire Grenade
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/a37a0546-db61-46de-a1ab-247685e5c709)
+
+> "This Grenade spreads burning frags over a wide area."  
+
+Price 70 / Rarity 4   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Fire Chance|Stun Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|2|18|1|1|1|10|100%|50% (3 Sec)|+10%|
+
+|Frags|Spread Radius|Total Crew Damage|Fire Chance|Accuracy Bonus|
+|-|-|-|-|-|
+|3|108|15|100%|100%|
+
+|ID|TNE_GRENADE_FIRE|
+|-|-|
+
+<br>
+
+## Anti-Hull Grenade
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/8dd3bd57-dc9d-4420-9cfb-b562e473b4ed)
+
+> "Fragments from this Grenade punch a breach and damage hull at the same time."  
+
+Price 70 / Rarity 4   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|2|19|1|1|1|10|100%|50% (3 Sec)|+10%|
+
+|Frags|Spread Radius|Base Hull Damage|Breach Chance|Accuracy Bonus|
+|-|-|-|-|-|
+|3|77|1|100%|100%|
+
+|ID|TNE_GRENADE_HULL|
+|-|-|
+
+<br>
+
+## Automatic Grenade Launcher
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/43d0938a-1857-4491-8bf9-9563cfe07d6e)
+
+> "This Grenade Launcher fires burst of 3 projectiles that has a lot of fragments to spread."  
+
+Price 105 / Rarity 5   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Accuracy Bonus|
+|----|-|-|-|-|-|-|-|-|
+|4|26|1|3|1|10|20%|50% (3 Sec)|+10%|
+
+|Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
+|-|-|-|-|-|-|
+|6|120|1|15|30%|100%|
+
+|ID|TNE_GRENADE_3|
+|-|-|
+
+<br>
+
+# Kernel Weapons
+
+## Frag Kernel
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/0b9f7ccc-667d-4035-b217-11e645c745f7)
+
+> "This weapon uses seed pods of giant plants from the Orchid home planet as ammunition. Kernels pierce shields, but also have a 35% chance to ignore their ammunition cost."  
+
+Price 60 / Rarity 4 (Only appears in orchid sectors)   
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Free Missile Chance|
+|----|-|-|-|-|-|-|-|-|
+|1|18|1|2|1|10|50%|50% (3 Sec)|35%|
+
+|Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
+|-|-|-|-|-|-|
+|2|84|1|15|30%|100%|
+
+|ID|TNE_KERNEL_FRAG|
+|-|-|
+
+<br>
+
+## Elite Frag Kernel
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/0b4a3d55-3dee-4e24-9b77-1da3cf8ccfff)
+
+> "This weapon uses seed pods of giant plants from the Orchid home planet as ammunition. Powerful Elite version with a guaranteed stun and higher chance to ignore their ammo cost."  
+
+Price 75 / Rarity 0     
+|Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Free Missile Chance|
+|----|-|-|-|-|-|-|-|-|
+|1|18|1|2|1|10|100%|100% (7 Sec)|50%|
+
+|Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
+|-|-|-|-|-|-|
+|2|84|1|15|100%|100%|
+
+|ID|TNE_KERNEL_FRAG_ELITE|
+|-|-|
+
+<br>
+
 # Particle Weapons
 
 ## Afterburner

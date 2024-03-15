@@ -117,7 +117,7 @@ Price 85 / Rarity 4
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/abbb6cc6-7309-44b0-bda4-e9c85816cbc9)
 
 > "A Drone created by Zoltan Pacifists. It emits particular electromagnetic waves that make every crew in room unable to fight, sabotage, and use abilities. Drones are immune to this effect."  <br><br>
--125 HP, 0.4x movement speed  
+-125 HP, 0.8x movement speed  
 -Cannot fight and sabotage  
 -Cannot destroy locked door  
 -Neutralizes crews in room for 7 seconds every 10 seconds  
@@ -179,7 +179,7 @@ Price 70 / Rarity 0
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/74d72c73-7b72-480f-b610-657bcdc11ff8)
 
 > "This drone is equipped with Shell's gas tech. It absorbs oxygen in located room and then releases toxic gas."  <br><br>
--160 HP, 0.6x movement speed  
+-160 HP, 0.8x movement speed  
 -Cannot fight and sabotage, destroys locked doors at 50% speed.  
 -Absorbs oxygen and releases gas to do 3 damage per sec to enemies in room  
 -Drones and the following species will be immune to the gas:  

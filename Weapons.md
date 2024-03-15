@@ -161,7 +161,7 @@ Price 100 / Rarity 0
 Price 100 / Rarity 5   
 |Power|Charge Time|Shots|Base Hull Damage|Shield Piercing|Accuracy Bonus|
 |-|-|-|-|-|-|
-|3|17|1|3|10|+100%|
+|3|19|1|3|10|+100%|
 
 |Ignores energy shields|
 |-|
@@ -512,9 +512,9 @@ Price 80 / Rarity 5
 > "Shoots electrons which do no damage but remove shields effectively. Does double damage to energy shields."  
 
 Price 50 / Rarity 3   
-|Power|Charge Time|Shots|Radius|Fire Chance|Accuracy Bonus|  
-|----|-|-|-|-|-|
-|1|13|3|35|20%|+10%|
+|Power|Charge Time|Shots|Radius|Accuracy Bonus|  
+|----|-|-|-|-|
+|1|13|3|35|+10%|
 
 |Does 1 Damage to shields|
 |-|  
@@ -532,9 +532,9 @@ Price 50 / Rarity 3
 > "Shoots electrons which do no damage but remove shields effectively. Does double damage to energy shields."  
 
 Price 70 / Rarity 4   
-|Power|Charge Time|Shots|Radius|Fire Chance|Accuracy Bonus|  
-|----|-|-|-|-|-|
-|2|15|5|38|10%|+10%|
+|Power|Charge Time|Shots|Radius|Accuracy Bonus|  
+|----|-|-|-|-|
+|2|15|5|38|+10%|
 
 |Does 1 Damage to shields|
 |-|  

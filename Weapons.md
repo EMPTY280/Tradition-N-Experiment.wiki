@@ -554,7 +554,7 @@ Price 70 / Rarity 4
 Price 70 / Rarity 4   
 |Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Accuracy Bonus|
 |----|-|-|-|-|-|-|-|-|
-|2|19|1|1|1|10|100%|50% (3 Sec)|+10%|
+|2|19|1|1|2|10|100%|50% (3 Sec)|+10%|
 
 |Frags|Spread Radius|Base Hull Damage|Breach Chance|Accuracy Bonus|
 |-|-|-|-|-|

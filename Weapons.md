@@ -594,7 +594,7 @@ Price 105 / Rarity 5
 Price 60 / Rarity 4 (Only appears in orchid sectors)   
 |Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Free Missile Chance|
 |----|-|-|-|-|-|-|-|-|
-|1|18|1|2|1|10|50%|50% (3 Sec)|35%|
+|1|18|1|2|1|10|20%|50% (3 Sec)|35%|
 
 |Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
 |-|-|-|-|-|-|
@@ -613,7 +613,7 @@ Price 60 / Rarity 4 (Only appears in orchid sectors)
 Price 75 / Rarity 0     
 |Power|Charge Time|Missile Use|Shots|Base Hull Damage|Shield Piercing|Breach Chance|Stun Chance|Free Missile Chance|
 |----|-|-|-|-|-|-|-|-|
-|1|18|1|2|1|10|100%|100% (7 Sec)|50%|
+|1|18|1|2|1|10|50%|50% (7 Sec)|50%|
 
 |Frags|Spread Radius|Total System Damage|Total Crew Damage|Breach Chance|Accuracy Bonus|
 |-|-|-|-|-|-|

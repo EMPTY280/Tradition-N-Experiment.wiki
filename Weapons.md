@@ -413,9 +413,9 @@ Price 100 / Rarity 5
 > "Self-teleporting explosive that does minor damage and spreads perception-disrupting nanomachines. Nanomachines will remain for 25 seconds. Can target your own ship."  
 
 Price 50 / Rarity 2   
-|Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
-|----|-|-|-|-|-|
-|1|14|1|1|1|+30%|
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Accuracy Bonus|
+|----|-|-|-|-|-|-|
+|1|14|1|1|1|30|+30%|
 
 |Effect Target|Duration|Move Speed|Repair|Man System|Damage Taken|Detect Lifeforms|Revealing Rooms|
 |-|-|-|-|-|-|-|-|
@@ -432,9 +432,9 @@ Price 50 / Rarity 2
 > "Self-teleporting explosive that sprays acidic fluid. Can target your own ship."  
 
 Price 60 / Rarity 3   
-|Power|Charge Time|Missile Use|Shots|Total System Damage|Accuracy Bonus|
-|----|-|-|-|-|-|
-|1|13|1|1|0|+30%|
+|Power|Charge Time|Missile Use|Shots|Total System Damage|Total Crew Damage|Accuracy Bonus|
+|----|-|-|-|-|-|-|
+|1|13|1|1|0|30|+30%|
 
 |Effect Target|Duration|Damage over Time|Repair Speed|
 |-|-|-|-|
@@ -539,7 +539,7 @@ Price 70 / Rarity 4
 
 |Frags|Spread Radius|Total Crew Damage|Fire Chance|Accuracy Bonus|
 |-|-|-|-|-|
-|3|108|15|100%|100%|
+|4|108|15|100%|100%|
 
 |ID|TNE_GRENADE_FIRE|
 |-|-|

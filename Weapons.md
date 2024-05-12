@@ -179,11 +179,11 @@ Price 100 / Rarity 5
 Price 80 / Rarity 5   
 |Power|Charge Time|Shots|Base Hull Damage|Fire Chance|
 |-|-|-|-|-|
-|3|14|3|3|10%|
+|3|13.5|3|3|10%|
 
 |Chain Effect Type|Amount|Max|
 |-|-|-|
-|Shots|+1|3|
+|Shots|+1|5|
 
 |ID|TNE_LASER_SASHA|
 |-|-|

@@ -216,9 +216,9 @@ Price 75 / Rarity 5
 > "A Laser weapon that repairs your ship by 1 point on every projectile hit. Requires 1 hull point to fire."  
 
 Price 70 / Rarity 5   
-|Power|Charge Time|Shots|Base Hull Damage|Fire Chance|Accuracy Bonus|
-|-|-|-|-|-|-|
-|1|9|2|1|10%|+30%|
+|Power|Charge Time|Shots|Base Hull Damage|Fire Chance|
+|-|-|-|-|-|
+|1|9|2|1|10%|
 
 |Lose 1 Hull when firing|
 |-|
@@ -233,7 +233,7 @@ Price 70 / Rarity 5
 
 # Missile Weapons
 ## 'Icarus' Railgun
-![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3a52dc17-a6a9-411e-8af8-4c5554e5afb8)
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3303ba7b-64d9-46eb-975a-ec322e277ce8)
 
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
@@ -250,7 +250,7 @@ Price 40 / Rarity 2
 <br>
 
 ## 'Daedalus' Railgun
-![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/fd6d9c46-9782-4617-b178-28edfc98e1d9)
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/b3a41af6-c833-46ad-8218-97a0955b17d5)
 
 > "A weapon that fires metal projectiles with rapid acceleration. Pierces all shields and does shield damage equal to hull damage."  
 
@@ -398,7 +398,7 @@ Price 45 / Rarity 1
 Price 100 / Rarity 5   
 |Power|Charge Time|Base Hull Damage|Breach Chance|
 |----|-|-|-|
-|4|8 ~ 32|2 ~ 8|20% ~ 80%|
+|4|7 ~ 28|2 ~ 8|20% ~ 80%|
 
 |ID|TNE_FOCUS_CAPACITOR|
 |-|-|
@@ -438,11 +438,11 @@ Price 60 / Rarity 3
 
 |Effect Target|Duration|Damage over Time|Repair Speed|
 |-|-|-|-|
-|Room|25|-4|-25%|
+|Room|17|-4|-25%|
 
 |Erosion Damage|Duration|Erosion Speed|
 |-|-|-|
-|4|25|1|
+|4|17|1.5|
 
 |ID|TNE_BOMB_ACID|
 |-|-|
@@ -807,7 +807,7 @@ Price 100 / Rarity 4
 <br>
 
 ## External Ion Stabilizer  
-![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/da0f5287-32ed-4136-a159-2f4f4274c007)
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/9aa0a23c-c81d-4b9d-956b-f8a3ad6b21e6)
 
 > "An assistance equipment mounted on weapon system, removes ion effect on targeted system after short delay. Can (and Must) target your own ship."  
 

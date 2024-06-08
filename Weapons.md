@@ -371,6 +371,61 @@ Price 80 / Rarity 5
 
 <br>
 
+## 'Trident' Beam
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/4f216dfc-3dec-4b05-8d21-8cb8eff555f7)
+
+> "A capacitor modified Beam weapon. Damage increases as it charged."  
+
+Price 70 / Rarity 3  
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Fire Chance|
+|----|-|-|-|-|-|
+|3|11 - 27|70|10|1 - 3|20%|
+
+|ID|TNE_BEAM_CAPACITOR|
+|-|-|
+
+<br>
+
+## 'Woldo' Beam
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/d7457d46-d7c2-4ffe-80bc-50e5822c326d)
+
+> "By the combination of Beam and Pinpoint, It does larger damage on first contact."  
+
+Price 90 / Rarity 4  
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Breach Chance|
+|----|-|-|-|-|-|
+|3|21|55|5|1|20%|
+
+|Fires Extra Pinpoint Shot|
+|-|
+
+|Base Hull Damage|Shield Piercing|Breach Chance|
+|----|-|-|
+|3|1|30%|
+
+|ID|TNE_BEAM_HYBRID|
+|-|-|
+
+<br>
+
+## 'Bill' Beam
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/3241f3a8-9dd8-404a-98d1-89da206d50b7)
+
+> "A powerful beam that cannot cause physical damage but rips breaches in the enemy's hull and lowers oxygen level. Pierces 1 shield."  
+
+Price 65 / Rarity 4  
+|Power|Charge Time|Beam Length|Beam Speed|Shield Piercing|Breach Chance|
+|----|-|-|-|-|-|
+|2|17|105|5|1|100%|
+
+|Absorbs oxygen in room by -50% on impact|
+|-|
+
+|ID|TNE_BEAM_BREACH_2|
+|-|-|
+
+<br>
+
 # Pinpoint Weapons
 ## 'Ulu' Pinpoint
 ![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/20464e5f-2185-4c6a-becf-94bd0dd6c59c)
@@ -401,6 +456,21 @@ Price 100 / Rarity 5
 |4|7 ~ 28|2 ~ 8|20% ~ 80%|
 
 |ID|TNE_FOCUS_CAPACITOR|
+|-|-|
+
+<br>
+
+## 'Tanto' Pinpoint
+![image](https://github.com/EMPTY280/Tradition-N-Experiment/assets/124433289/7b358a95-c2c1-4a5f-b9e4-3c9106f1a5df)
+
+> "A potentially incredibly powerful Pinpoint, adapting to its environment. Damage increases by 0.75 every time you fire, but can increase an infinite amount of times."  
+
+Price 90 / Rarity 4   
+|Power|Charge Time|Base Hull Damage|Damage Increment|Breach Chance|
+|----|-|-|-|-|
+|3|14|3|0.75|30%|
+
+|ID|TNE_FOCUS_ADAPT|
 |-|-|
 
 <br>

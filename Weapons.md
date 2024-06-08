@@ -307,9 +307,9 @@ Price 70 / Rarity 4
 > "A Beam weapon that freezes targeted rooms."  
 
 Price 70 / Rarity 2  
-|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Radius|Total Crew Damage|Breach Chance|Stun Chance|
-|----|-|-|-|-|-|-|-|-|
-|2|17|75|5|1|45|30|30%|100% (3 Sec)|
+|Power|Charge Time|Beam Length|Beam Speed|Base Hull Damage|Total Crew Damage|Breach Chance|Stun Chance|
+|----|-|-|-|-|-|-|-|
+|2|17|75|5|1|30|30%|100% (3 Sec)|
 
 |Locks down room upon impact|
 |-|
